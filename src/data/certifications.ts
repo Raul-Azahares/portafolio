@@ -1,4 +1,4 @@
 export const certifications = [
-  { name: "Example Cloud Certification", issuer: "Example Provider", year: "2025" },
-  { name: "Example Backend Certification", issuer: "Example Academy", year: "2024" },
+  { name: "Microsoft Applied Skills: Get started developing agents in Microsoft Foundry", issuer: "Microsoft" },
+  { name: "AI-Enabled Applications for Customer Service", issuer: "IBM SkillsBuild" },
 ];
